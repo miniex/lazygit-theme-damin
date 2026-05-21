@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jesseduffield/lazygit/master/schema/config.json
+# damin — lazygit theme. Palette: #98ABCC (blue) · #E890B0 (pink) on #1e1e1e.
+# https://github.com/miniex/lazygit-theme-damin
+# Standalone lazygit config — see README for activation options.
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#E890B0"
+      - bold
+    inactiveBorderColor:
+      - "#98ABCC"
+    searchingActiveBorderColor:
+      - "#98ABCC"
+      - bold
+
+    # Bottom keybind hints.
+    optionsTextColor:
+      - "#98ABCC"
+
+    selectedLineBgColor:
+      - "#3a3a3a"
+    inactiveViewSelectedLineBgColor:
+      - "#2a2a2a"
+
+    cherryPickedCommitBgColor:
+      - "#E890B0"
+    cherryPickedCommitFgColor:
+      - "#1e1e1e"
+
+    # Honey — a deliberate third hue, distinct from the blue/pink pair.
+    markedBaseCommitBgColor:
+      - "#F5C76A"
+    markedBaseCommitFgColor:
+      - "#1e1e1e"
+
+    unstagedChangesColor:
+      - "#D8788C"
+
+    defaultFgColor:
+      - "#ffffff"
+
+  authorColors:
+    "*": "#98ABCC"
+
+  # Listed branches only; others keep lazygit's recency colors.
+  branchColors:
+    main: "#E890B0"
+    master: "#E890B0"

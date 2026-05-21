@@ -1,0 +1,5 @@
+# yamlfmt config — https://github.com/google/yamlfmt
+formatter:
+    type: basic
+    retain_line_breaks: true
+    indent: 2
